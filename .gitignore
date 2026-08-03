@@ -1,3 +1,9 @@
+# SQLite database (created automatically on first run — each clone starts fresh)
+tasks.db
+tasks.db-journal
+tasks.db-wal
+tasks.db-shm
+
 # Logs
 logs
 *.log
